@@ -72,13 +72,13 @@
 
       /* ---------- Galeri ---------- */
       galleryTitle: "Galeri",
-      gallerySub: "Gambar sebenar akan dimasukkan di sini. (Kotak di bawah ialah tempat letak gambar.)",
-      ph1: "Ruang tamu",
-      ph2: "Bilik tidur",
-      ph3: "Dapur",
-      ph4: "Bilik air",
-      ph5: "Halaman &amp; parkir",
-      ph6: "Pemandangan sekitar",
+      gallerySub: "Lihat suasana sebenar di Mama Homestay Papar.",
+      ph1: "Halaman &amp; Parkir",
+      ph2: "Bilik Utama",
+      ph3: "Bilik Kedua",
+      ph4: "Bilik Ketiga",
+      ph5: "Dapur Kering",
+      ph6: "Dapur Basah",
 
       /* ---------- Lokasi ---------- */
       locationTitle: "Lokasi",
@@ -285,13 +285,13 @@
 
       /* ---------- Gallery ---------- */
       galleryTitle: "Gallery",
-      gallerySub: "Real photos will be added here. (The boxes below are placeholders.)",
-      ph1: "Living room",
-      ph2: "Bedroom",
-      ph3: "Kitchen",
-      ph4: "Bathroom",
-      ph5: "Compound &amp; parking",
-      ph6: "Surroundings",
+      gallerySub: "A look inside Mama Homestay Papar.",
+      ph1: "Yard &amp; Parking",
+      ph2: "Master Bedroom",
+      ph3: "Second Bedroom",
+      ph4: "Third Bedroom",
+      ph5: "Dry Kitchen",
+      ph6: "Wet Kitchen",
 
       /* ---------- Location ---------- */
       locationTitle: "Location",
