@@ -9,9 +9,9 @@
    ========================================================================== */
 
 const CONFIG = {
-  // Format antarabangsa, digit sahaja. 011-4302 2004 -> 601143022004
-  whatsappNumber: "601143022004",
-  phoneDisplay: "011-4302 2004",
+  // Format antarabangsa, digit sahaja. 019-840 8005 -> 60198408005
+  whatsappNumber: "60198408005",
+  phoneDisplay: "019-840 8005",
   email: "mamahomestay24@gmail.com",
 
   currency: "RM",
