@@ -87,17 +87,23 @@ p { margin: 0 0 1em; }
 .hero .btn-primary:hover { background: #f2b658; }
 
 /* Hero */
-.hero { background: linear-gradient(135deg, var(--brand) 0%, var(--brand-dark) 62%, var(--brand-deep) 100%); color: #fff; overflow: hidden; }
-.hero-inner { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 2rem; align-items: center; padding: 4.5rem 0 5rem; }
+.hero {
+  color: #fff; overflow: hidden; display: flex; align-items: center;
+  min-height: clamp(520px, 82vh, 760px);
+  background:
+    linear-gradient(90deg, rgba(48, 24, 16, 0.92) 0%, rgba(109, 57, 39, 0.78) 38%, rgba(109, 57, 39, 0.25) 68%, rgba(0, 0, 0, 0) 100%),
+    linear-gradient(0deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0) 30%),
+    url("assets/Depanrumah.jpeg") center 65% / cover no-repeat var(--brand-deep);
+}
+.hero-inner { padding: 4.5rem 0 5rem; }
+.hero-copy { max-width: 36rem; }
 .eyebrow { color: var(--accent); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.85rem; }
-.hero h1 { color: #fff; font-size: clamp(2rem, 5vw, 3.3rem); }
+.hero h1 { color: #fff; font-size: clamp(2rem, 5vw, 3.3rem); text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35); }
 .accent { color: var(--accent); }
-.lead { font-size: 1.15rem; color: #d6ebe5; max-width: 34em; }
+.lead { font-size: 1.15rem; color: rgba(255, 255, 255, 0.92); max-width: 34em; text-shadow: 0 1px 10px rgba(0, 0, 0, 0.3); }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin: 1.5rem 0; }
 .hero-points { list-style: none; display: flex; flex-wrap: wrap; gap: 0.6rem 1.4rem; padding: 0; margin: 0; color: #fff; font-weight: 500; }
 .hero-points li::before { content: "\2713"; color: var(--accent); margin-right: 0.45rem; font-weight: 800; }
-.hero-visual { display: grid; place-items: center; }
-.house-svg { width: min(460px, 100%); height: auto; filter: drop-shadow(0 18px 30px rgba(0, 0, 0, 0.3)); }
 
 /* Sections */
 .section { padding: 4.5rem 0; }
@@ -264,9 +270,13 @@ input[aria-invalid="true"], select[aria-invalid="true"], textarea[aria-invalid="
 
 /* Responsive */
 @media (max-width: 900px) {
-  .hero-inner { grid-template-columns: 1fr; padding: 3rem 0 3.5rem; }
-  .hero-visual { order: -1; }
-  .house-svg { width: min(340px, 92%); }
+  .hero {
+    min-height: 0;
+    background:
+      linear-gradient(180deg, rgba(48, 24, 16, 0.55) 0%, rgba(109, 57, 39, 0.82) 55%, rgba(48, 24, 16, 0.92) 100%),
+      url("assets/Depanrumah.jpeg") center / cover no-repeat var(--brand-deep);
+  }
+  .hero-inner { padding: 4rem 0 3.5rem; }
   .grid-3, .grid-2, .location-grid { grid-template-columns: 1fr; }
   .gallery { grid-template-columns: repeat(2, 1fr); }
   .room.featured, .room.featured:hover { transform: none; }
