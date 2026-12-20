@@ -17,7 +17,6 @@
     ms: {
       /* ---------- Umum ---------- */
       skip: "Terus ke kandungan",
-      dummyBar: "Halaman contoh. Semua maklumat, harga dan gambar adalah sementara.",
       brandAria: "Mama Homestay Papar - laman utama",
       navHighlights: "Kemudahan",
       navRooms: "Pakej",
@@ -47,7 +46,7 @@
 
       /* ---------- Kemudahan ---------- */
       highlightsTitle: "Kemudahan untuk keselesaan anda",
-      highlightsSub: "Semua yang anda perlukan untuk penginapan yang tenang. (Senarai contoh)",
+      highlightsSub: "Semua yang anda perlukan untuk penginapan yang tenang.",
       feat1Title: "Penghawa dingin",
       feat1Desc: "Penghawa dingin di setiap bilik dan ruang tamu.",
       feat2Title: "Wi-Fi percuma",
@@ -84,7 +83,7 @@
       locationTitle: "Lokasi",
       locationSub: "Mama Homestay Papar - cari \"Mama Homestay Papar\" di Google Maps untuk arah tuju.",
       nearbyTitle: "Tempat menarik berdekatan",
-      nearbyNote: "Jarak di bawah ialah anggaran. Akan dikemas kini dengan jarak tepat.",
+      nearbyNote: "Jarak di bawah ialah anggaran.",
       kimanisName: "Kimanis Petroleum Training Centre",
       pekanPapar: "Pekan Papar",
       pekanBenoni: "Pekan Benoni",
@@ -137,15 +136,15 @@
       /* ---------- Soalan lazim ---------- */
       faqTitle: "Soalan lazim",
       faqQ1: "Pukul berapa waktu daftar masuk dan keluar?",
-      faqA1: "Daftar masuk dari 2:00 petang dan daftar keluar sebelum 12:00 tengah hari. (Waktu contoh, akan dikemas kini.)",
+      faqA1: "Daftar masuk selepas 2:00 petang dan daftar keluar sebelum 12:00 tengah hari.",
       faqQ2: "Adakah perlu bayar deposit?",
-      faqA2: "Deposit tempahan mungkin diperlukan untuk mengesahkan tarikh anda. Butiran akan dimaklumkan melalui WhatsApp. (Contoh)",
+      faqA2: "Ya. Deposit RM100 diperlukan untuk lock tarikh anda (RM500 untuk kenduri atau majlis). Deposit tidak dikembalikan sekiranya berlaku pembatalan atau perubahan tarikh.",
       faqQ3: "Bolehkah bawa lebih ramai tetamu daripada yang dinyatakan?",
-      faqA3: "Sila maklumkan bilangan tetamu sebenar semasa menempah. Caj tambahan mungkin dikenakan. (Contoh)",
+      faqA3: "Sila maklumkan bilangan tetamu sebenar semasa menempah. Caj tambahan RM10 seorang dikenakan bagi tetamu yang melebihi had.",
       faqQ4: "Adakah ada tempat letak kenderaan?",
       faqA4: "Ada. Ruang parkir yang luas disediakan di halaman rumah.",
       faqQ5: "Boleh bawa haiwan peliharaan?",
-      faqA5: "Sila tanya terlebih dahulu melalui WhatsApp. (Contoh, dasar sebenar akan dikemas kini.)",
+      faqA5: "Haiwan peliharaan tidak dibenarkan dibawa masuk ke dalam rumah penginapan.",
       faqQ6: "Bagaimana cara bayaran?",
       faqA6: "Selepas tarikh disahkan, kami akan kongsi butiran bayaran melalui WhatsApp.",
       faqQ7: "Di mana saya boleh baca peraturan penuh dan terma diskaun?",
@@ -161,7 +160,6 @@
       footerLinkLocation: "Lokasi",
       footerLinkBook: "Tempah",
       footerLinkRules: "Peraturan &amp; Terma Diskaun",
-      footerDummy: "Halaman contoh.",
       fabAria: "Hubungi kami melalui WhatsApp",
 
       /* ---------- Halaman peraturan ---------- */
@@ -213,12 +211,11 @@
       svc999: "Talian Kecemasan Kebangsaan",
       footerLinkEmergency: "Talian Kecemasan",
       discountIntro: "Diskaun (jika ditawarkan) tertakluk kepada terma berikut.",
-      discountNote: "Peratusan dan syarat diskaun sebenar akan dimasukkan selepas disahkan oleh tuan rumah. Kandungan di bawah ialah contoh.",
       discountList: [
         { t: "Kelayakan", d: "Diskaun hanya terpakai untuk tempahan yang dibuat terus melalui laman ini atau WhatsApp rasmi homestay." },
         { t: "Tidak boleh digabungkan", d: "Hanya satu diskaun boleh digunakan bagi setiap tempahan. Diskaun tidak boleh digabungkan dengan promosi lain." },
         { t: "Tarikh &amp; ketersediaan", d: "Diskaun tertakluk kepada ketersediaan dan mungkin tidak terpakai pada musim perayaan, cuti sekolah dan hujung minggu panjang." },
-        { t: "Penginapan berbilang malam", d: "Diskaun untuk penginapan beberapa malam (jika ditawarkan) dikira mengikut bilangan malam yang disahkan. [Kadar diskaun akan dikemas kini]" },
+        { t: "Penginapan berbilang malam", d: "Diskaun untuk penginapan beberapa malam (jika ditawarkan) dikira mengikut bilangan malam yang disahkan." },
         { t: "Pengesahan", d: "Diskaun perlu dimaklumkan semasa menempah dan disahkan oleh tuan rumah sebelum bayaran dibuat. Diskaun tidak boleh dituntut selepas bayaran selesai." },
         { t: "Tiada nilai tunai", d: "Diskaun tidak boleh ditukar kepada wang tunai atau dipindahkan kepada orang lain." },
         { t: "Hak tuan rumah", d: "Tuan rumah berhak meminda atau menamatkan tawaran diskaun pada bila-bila masa tanpa notis. Tempahan yang telah disahkan tidak terjejas." },
@@ -231,7 +228,6 @@
     en: {
       /* ---------- General ---------- */
       skip: "Skip to content",
-      dummyBar: "Sample page. All information, prices and photos are temporary.",
       brandAria: "Mama Homestay Papar - home",
       navHighlights: "Amenities",
       navRooms: "Packages",
@@ -261,7 +257,7 @@
 
       /* ---------- Amenities ---------- */
       highlightsTitle: "Amenities for your comfort",
-      highlightsSub: "Everything you need for a restful stay. (Sample list)",
+      highlightsSub: "Everything you need for a restful stay.",
       feat1Title: "Air conditioning",
       feat1Desc: "Air conditioning in every bedroom and living room.",
       feat2Title: "Free Wi-Fi",
@@ -298,7 +294,7 @@
       locationTitle: "Location",
       locationSub: "Mama Homestay Papar - search \"Mama Homestay Papar\" on Google Maps for directions.",
       nearbyTitle: "Nearby attractions",
-      nearbyNote: "Distances below are approximate. They will be updated with exact distances.",
+      nearbyNote: "Distances below are approximate.",
       kimanisName: "Kimanis Petroleum Training Centre",
       pekanPapar: "Papar Town",
       pekanBenoni: "Benoni Town",
@@ -351,15 +347,15 @@
       /* ---------- FAQ ---------- */
       faqTitle: "Frequently asked questions",
       faqQ1: "What are the check-in and check-out times?",
-      faqA1: "Check-in from 2:00 pm and check-out before 12:00 noon. (Sample times, to be updated.)",
+      faqA1: "Check-in after 2:00 pm and check-out before 12:00 noon.",
       faqQ2: "Is a deposit required?",
-      faqA2: "A booking deposit may be required to confirm your dates. Details will be shared on WhatsApp. (Sample)",
+      faqA2: "Yes. A RM100 deposit is required to lock your dates (RM500 for kenduri or events). The deposit is not refunded if you cancel or change your dates.",
       faqQ3: "Can I bring more guests than stated?",
-      faqA3: "Please tell us the actual number of guests when booking. Extra charges may apply. (Sample)",
+      faqA3: "Please tell us the actual number of guests when booking. An extra RM10 per person applies for guests above the limit.",
       faqQ4: "Is there parking?",
       faqA4: "Yes. Ample parking space is available at the house compound.",
       faqQ5: "Are pets allowed?",
-      faqA5: "Please ask us first on WhatsApp. (Sample, the actual policy will be updated.)",
+      faqA5: "Pets are not allowed inside the house.",
       faqQ6: "How do I pay?",
       faqA6: "Once your dates are confirmed, we will share the payment details on WhatsApp.",
       faqQ7: "Where can I read the full rules and discount terms?",
@@ -375,7 +371,6 @@
       footerLinkLocation: "Location",
       footerLinkBook: "Book",
       footerLinkRules: "Rules &amp; Discount Terms",
-      footerDummy: "Sample page.",
       fabAria: "Contact us on WhatsApp",
 
       /* ---------- Rules page ---------- */
@@ -427,12 +422,11 @@
       svc999: "National Emergency Line",
       footerLinkEmergency: "Emergency Contacts",
       discountIntro: "Discounts (if offered) are subject to the following terms.",
-      discountNote: "The actual discount rates and conditions will be added once confirmed by the host. The content below is a sample.",
       discountList: [
         { t: "Eligibility", d: "Discounts only apply to bookings made directly through this website or the homestay's official WhatsApp." },
         { t: "Cannot be combined", d: "Only one discount can be used per booking. Discounts cannot be combined with other promotions." },
         { t: "Dates &amp; availability", d: "Discounts are subject to availability and may not apply during festive seasons, school holidays and long weekends." },
-        { t: "Multi-night stays", d: "Discounts for multi-night stays (if offered) are calculated based on the confirmed number of nights. [Discount rate to be updated]" },
+        { t: "Multi-night stays", d: "Discounts for multi-night stays (if offered) are calculated based on the confirmed number of nights." },
         { t: "Confirmation", d: "Discounts must be mentioned when booking and confirmed by the host before payment. They cannot be claimed after payment is made." },
         { t: "No cash value", d: "Discounts cannot be exchanged for cash or transferred to another person." },
         { t: "Host's rights", d: "The host may amend or end a discount offer at any time without notice. Bookings already confirmed are not affected." },
