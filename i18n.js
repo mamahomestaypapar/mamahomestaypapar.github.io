@@ -174,6 +174,7 @@
       rulesIntro: "Terima kasih kerana memilih Mama Homestay sebagai tempat istirahat anda. Bagi menjamin keselesaan sepanjang anda menginap, sila patuhi peraturan berikut:",
       rulesList: [
         { t: "Waktu daftar", d: "Daftar masuk selepas jam 2:00 petang dan daftar keluar sebelum jam 12:00 tengah hari." },
+        { t: "Pembatalan &amp; tukar tarikh", d: "Tempahan yang telah dibayar deposit tidak boleh dibatalkan atau ditukar tarikh. Sekiranya berlaku pembatalan atau perubahan tarikh, deposit tidak akan dikembalikan. Sila muktamadkan tarikh anda sebelum membuat bayaran." },
         { t: "Had tetamu", d: "Bilangan penginap yang dibenarkan adalah maksimum 12 orang termasuk kanak-kanak. Caj RM10 per kepala jika melebihi 12 orang." },
         { t: "Penjagaan kemudahan", d: "Gunakan semua kemudahan dengan cermat. Sekiranya terdapat kerosakan semasa menginap, maklumkan kepada pihak pengurusan dengan segera. Kos kerosakan ditanggung oleh penginap." },
         { t: "Larangan bau", d: "Penginap tidak dibenarkan membawa durian atau sebarang makanan yang berbau kurang menyenangkan ke dalam rumah penginapan." },
@@ -387,6 +388,7 @@
       rulesIntro: "Thank you for choosing Mama Homestay as your place to rest. To ensure your comfort throughout your stay, please observe the following rules:",
       rulesList: [
         { t: "Check-in &amp; check-out", d: "Check-in after 2:00 pm and check-out before 12:00 noon." },
+        { t: "Cancellation &amp; date changes", d: "Bookings with a paid deposit cannot be cancelled or have their dates changed. If you cancel or change your dates, the deposit will not be refunded. Please finalise your dates before making payment." },
         { t: "Guest limit", d: "The maximum number of guests allowed is 12, including children. A charge of RM10 per person applies for more than 12 guests." },
         { t: "Care of facilities", d: "Please use all facilities with care. Report any damage to the management immediately; the cost of damage is borne by the guest." },
         { t: "No strong odours", d: "Guests may not bring durian or any food with an unpleasant odour into the house." },
